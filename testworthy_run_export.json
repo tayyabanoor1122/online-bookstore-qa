@@ -1,0 +1,761 @@
+{
+  "testRun": {
+    "id": 2024,
+    "name": "\tRelease 1.0, Cycle 1",
+    "status": "in-progress",
+    "executionDate": "2026-12-17T12:02:33.551Z"
+  },
+  "executions": [
+    {
+      "id": "exec-0",
+      "testCaseId": 68775,
+      "testCaseNumber": 3,
+      "testCaseName": "Register with empty mandatory fields",
+      "sectionPaths": [
+        "Registration"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        6882
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-01",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 402,
+      "executedByName": "Tayyaba noor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-1",
+      "testCaseId": 68779,
+      "testCaseNumber": 7,
+      "testCaseName": "Login with wrong password",
+      "sectionPaths": [
+        "Login"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        6883
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-02",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 402,
+      "executedByName": "Tayyaba noor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-2",
+      "testCaseId": 68791,
+      "testCaseNumber": 19,
+      "testCaseName": "Update quantity",
+      "sectionPaths": [
+        "Cart"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        6887
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-06",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 402,
+      "executedByName": "Tayyaba noor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-3",
+      "testCaseId": 68793,
+      "testCaseNumber": 21,
+      "testCaseName": "Enter zero or negative quantity",
+      "sectionPaths": [
+        "Cart"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        6887
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-06",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 402,
+      "executedByName": "Tayyaba noor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-4",
+      "testCaseId": 68795,
+      "testCaseNumber": 23,
+      "testCaseName": "Checkout with valid details",
+      "sectionPaths": [
+        "Checkout"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        6888
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-07",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 402,
+      "executedByName": "Tayyaba noor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-5",
+      "testCaseId": 68797,
+      "testCaseNumber": 25,
+      "testCaseName": "Checkout with missing address",
+      "sectionPaths": [
+        "Checkout"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        6888
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-07",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 402,
+      "executedByName": "Tayyaba noor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-6",
+      "testCaseId": 68799,
+      "testCaseNumber": 27,
+      "testCaseName": "Confirmation page after order",
+      "sectionPaths": [
+        "Order Confirmation"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        6889
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-08",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 402,
+      "executedByName": "Tayyaba noor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-7",
+      "testCaseId": 68801,
+      "testCaseNumber": 29,
+      "testCaseName": "Refresh confirmation page",
+      "sectionPaths": [
+        "Order Confirmation"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        6889
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-08",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 402,
+      "executedByName": "Tayyaba noor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-8",
+      "testCaseId": 68803,
+      "testCaseNumber": 31,
+      "testCaseName": "Mobile layout",
+      "sectionPaths": [
+        "Non-Functional"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        6890
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 402,
+      "executedByName": "Tayyaba noor",
+      "status": "skipped",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-9",
+      "testCaseId": 68773,
+      "testCaseNumber": 1,
+      "testCaseName": "Register with valid details",
+      "sectionPaths": [
+        "Registration"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        6882
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-01",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 402,
+      "executedByName": "Tayyaba noor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-10",
+      "testCaseId": 68774,
+      "testCaseNumber": 2,
+      "testCaseName": "Register with an existing email",
+      "sectionPaths": [
+        "Registration"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        6882
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-01",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 402,
+      "executedByName": "Tayyaba noor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-11",
+      "testCaseId": 68776,
+      "testCaseNumber": 4,
+      "testCaseName": "Register with invalid email format",
+      "sectionPaths": [
+        "Registration"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        6882
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-01",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 402,
+      "executedByName": "Tayyaba noor",
+      "status": "failed",
+      "duration": 0,
+      "notes": "The message \"Account created. You can now log in.\" was shown.",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-12",
+      "testCaseId": 68777,
+      "testCaseNumber": 5,
+      "testCaseName": "Password shorter than 8 characters",
+      "sectionPaths": [
+        "Registration"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        6882
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-01",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 402,
+      "executedByName": "Tayyaba noor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-13",
+      "testCaseId": 68778,
+      "testCaseNumber": 6,
+      "testCaseName": "Login with valid credentials",
+      "sectionPaths": [
+        "Login"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        6883
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-02",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 402,
+      "executedByName": "Tayyaba noor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-14",
+      "testCaseId": 68780,
+      "testCaseNumber": 8,
+      "testCaseName": "Logout ends the session",
+      "sectionPaths": [
+        "Login"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        6883
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-02",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 402,
+      "executedByName": "Tayyaba noor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-15",
+      "testCaseId": 68781,
+      "testCaseNumber": 9,
+      "testCaseName": "Password field is masked",
+      "sectionPaths": [
+        "Login"
+      ],
+      "priority": "low",
+      "sectionScopeIds": [
+        6883
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-02",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 402,
+      "executedByName": "Tayyaba noor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-16",
+      "testCaseId": 68782,
+      "testCaseNumber": 10,
+      "testCaseName": "Browse book catalog",
+      "sectionPaths": [
+        "Catalog"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        6884
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-03",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 402,
+      "executedByName": "Tayyaba noor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-17",
+      "testCaseId": 68783,
+      "testCaseNumber": 11,
+      "testCaseName": "Move between catalog pages",
+      "sectionPaths": [
+        "Catalog"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        6884
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-03",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 402,
+      "executedByName": "Tayyaba noor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-18",
+      "testCaseId": 68784,
+      "testCaseNumber": 12,
+      "testCaseName": "Search by full title",
+      "sectionPaths": [
+        "Search"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        6885
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-04",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 402,
+      "executedByName": "Tayyaba noor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-19",
+      "testCaseId": 68785,
+      "testCaseNumber": 13,
+      "testCaseName": "Search by partial author name in lowercase",
+      "sectionPaths": [
+        "Search"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        6885
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-04",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 402,
+      "executedByName": "Tayyaba noor",
+      "status": "failed",
+      "duration": 0,
+      "notes": "\"No results found.\" was shown, although the catalog has books by Daniel Reyes.",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-20",
+      "testCaseId": 68786,
+      "testCaseNumber": 14,
+      "testCaseName": "Search for a non-existent book",
+      "sectionPaths": [
+        "Search"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        6885
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-04",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 402,
+      "executedByName": "Tayyaba noor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-21",
+      "testCaseId": 68787,
+      "testCaseNumber": 15,
+      "testCaseName": "Search with special characters",
+      "sectionPaths": [
+        "Search"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        6885
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 402,
+      "executedByName": "Tayyaba noor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-22",
+      "testCaseId": 68788,
+      "testCaseNumber": 16,
+      "testCaseName": "View book details",
+      "sectionPaths": [
+        "Book Details"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        6886
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-05",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 402,
+      "executedByName": "Tayyaba noor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-23",
+      "testCaseId": 68789,
+      "testCaseNumber": 17,
+      "testCaseName": "Out-of-stock book",
+      "sectionPaths": [
+        "Book Details"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        6886
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-05",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 402,
+      "executedByName": "Tayyaba noor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-24",
+      "testCaseId": 68790,
+      "testCaseNumber": 18,
+      "testCaseName": "Add a book to cart",
+      "sectionPaths": [
+        "Cart"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        6887
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-06",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 402,
+      "executedByName": "Tayyaba noor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-25",
+      "testCaseId": 68792,
+      "testCaseNumber": 20,
+      "testCaseName": "Remove a book",
+      "sectionPaths": [
+        "Cart"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        6887
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-06",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 402,
+      "executedByName": "Tayyaba noor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-26",
+      "testCaseId": 68794,
+      "testCaseNumber": 22,
+      "testCaseName": "Quantity above available stock",
+      "sectionPaths": [
+        "Cart"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        6887
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-06",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 402,
+      "executedByName": "Tayyaba noor",
+      "status": "failed",
+      "duration": 0,
+      "notes": "The cart accepted a quantity of 10 and no stock limit message was shown.",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-27",
+      "testCaseId": 68796,
+      "testCaseNumber": 24,
+      "testCaseName": "Checkout with empty cart",
+      "sectionPaths": [
+        "Checkout"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        6888
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-07",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 402,
+      "executedByName": "Tayyaba noor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-28",
+      "testCaseId": 68798,
+      "testCaseNumber": 26,
+      "testCaseName": "Declined test card",
+      "sectionPaths": [
+        "Checkout"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        6888
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-07",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 402,
+      "executedByName": "Tayyaba noor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-29",
+      "testCaseId": 68800,
+      "testCaseNumber": 28,
+      "testCaseName": "Confirmation email",
+      "sectionPaths": [
+        "Order Confirmation"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        6889
+      ],
+      "automationFlags": [],
+      "jiraReference": "FR-08",
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 402,
+      "executedByName": "Tayyaba noor",
+      "status": "blocked",
+      "duration": 0,
+      "notes": "Demo application has no email service, so the confirmation email cannot be verified.",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-30",
+      "testCaseId": 68802,
+      "testCaseNumber": 30,
+      "testCaseName": "Home page load time",
+      "sectionPaths": [
+        "Non-Functional"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        6890
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 402,
+      "executedByName": "Tayyaba noor",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    }
+  ],
+  "summary": {
+    "total": 31,
+    "passed": 26,
+    "failed": 3,
+    "skipped": 1,
+    "duration": 0
+  }
+}

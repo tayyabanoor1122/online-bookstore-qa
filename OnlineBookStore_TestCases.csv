@@ -1,0 +1,76 @@
+﻿Test Case ID,Test Suite,Test Scenario,Test Steps,Expected Result,Priority,Test Type,Automation Candidate,Requirement,Status,Comment,Defect ID
+TC-001,Registration,Register with valid details,"1. Open Register page
+2. Enter name, unused email and valid password
+3. Click Register",Account is created and success message is shown,High,"Smoke, Regression",Yes,FR-01,Passed,,
+TC-002,Registration,Register with an existing email,"1. Open Register page
+2. Enter an already registered email
+3. Click Register","Account is not created; ""email already registered"" error is shown",High,"Negative, Regression",Yes,FR-01,Passed,,
+TC-003,Registration,Register with empty mandatory fields,"1. Open Register page
+2. Leave all fields blank
+3. Click Register",Validation message appears for each required field,Medium,Negative,Yes,FR-01,Passed,,
+TC-004,Registration,Register with invalid email format,"1. Enter ""user@@mail"" as email
+2. Fill other fields
+3. Click Register",Invalid email error is shown,Medium,Negative,Yes,FR-01,Failed,"The message ""Account created. You can now log in."" was shown.",BUG-001
+TC-005,Registration,Password shorter than 8 characters,"1. Enter a 5-character password
+2. Fill other fields
+3. Click Register",Password length error is shown,Medium,Negative,Yes,FR-01,Passed,,
+TC-006,Login,Login with valid credentials,"1. Open Login page
+2. Enter registered email and password
+3. Click Login",User is logged in and lands on home page,High,"Smoke, Regression",Yes,FR-02,Passed,,
+TC-007,Login,Login with wrong password,"1. Enter registered email
+2. Enter wrong password
+3. Click Login",Generic invalid credentials error is shown,High,"Negative, Regression",Yes,FR-02,Passed,,
+TC-008,Login,Logout ends the session,"1. Log in
+2. Click Logout
+3. Press browser Back button",Protected pages cannot be accessed after logout,High,Regression,Yes,FR-02,Passed,,
+TC-009,Login,Password field is masked,"1. Open Login page
+2. Type a password",Characters are hidden,Low,Regression,No,FR-02,Passed,,
+TC-010,Catalog,Browse book catalog,"1. Open home page
+2. Go to Books","Books are listed with title, author, price and image",High,"Smoke, Regression",Yes,FR-03,Passed,,
+TC-011,Catalog,Move between catalog pages,"1. Open Books
+2. Click Next, then Previous",Correct books load on each page without duplicates,Medium,Regression,Yes,FR-03,Passed,,
+TC-012,Search,Search by full title,"1. Enter an existing book title
+2. Click Search",Matching book is shown,High,"Smoke, Regression",Yes,FR-04,Passed,,
+TC-013,Search,Search by partial author name in lowercase,"1. Enter part of an author name in lowercase
+2. Click Search",All books by matching authors are shown,Medium,Regression,Yes,FR-04,Failed,"""No results found."" was shown, although the catalog has books by Daniel Reyes.",BUG-002
+TC-014,Search,Search for a non-existent book,"1. Enter ""zzqx123""
+2. Click Search","""No results found"" message is shown",Medium,Negative,Yes,FR-04,Passed,,
+TC-015,Search,Search with special characters,"1. Enter <script>alert(1)</script>
+2. Click Search",No script runs; input is handled safely,High,Negative,Yes,NFR-Security,Passed,,
+TC-016,Book Details,View book details,"1. Open catalog
+2. Click a book","Title, author, price, description and stock status are shown",High,"Smoke, Regression",Yes,FR-05,Passed,,
+TC-017,Book Details,Out-of-stock book,1. Open a book with zero stock,"""Out of stock"" is shown and Add to Cart is disabled",Medium,Negative,No,FR-05,Passed,,
+TC-018,Cart,Add a book to cart,"1. Open a book
+2. Click Add to Cart
+3. Open cart",Book appears with quantity 1 and correct price,High,"Smoke, Regression",Yes,FR-06,Passed,,
+TC-019,Cart,Update quantity,"1. Open cart with one book
+2. Change quantity to 3",Subtotal and total are recalculated correctly,High,Regression,Yes,FR-06,Passed,,
+TC-020,Cart,Remove a book,"1. Open cart
+2. Click Remove",Book is removed and total is updated,Medium,Regression,Yes,FR-06,Passed,,
+TC-021,Cart,Enter zero or negative quantity,"1. Open cart
+2. Enter -1, then 0",Value is rejected or item removal is confirmed; total is never negative,High,Negative,Yes,FR-06,Passed,,
+TC-022,Cart,Quantity above available stock,"1. Open cart
+2. Enter quantity greater than stock",Stock limit message is shown,Medium,Negative,No,FR-06,Failed,The cart accepted a quantity of 10 and no stock limit message was shown.,BUG-003
+TC-023,Checkout,Checkout with valid details,"1. Log in with item in cart
+2. Click Checkout
+3. Enter address and test payment
+4. Place order",Order is placed successfully,High,"Smoke, Regression",Yes,FR-07,Passed,,
+TC-024,Checkout,Checkout with empty cart,"1. Open empty cart
+2. Try to check out",Checkout is blocked with a message,Medium,Negative,Yes,FR-07,Passed,,
+TC-025,Checkout,Checkout with missing address,"1. Start checkout
+2. Leave address blank
+3. Place order",Address validation error; no order created,High,"Negative, Regression",Yes,FR-07,Passed,,
+TC-026,Checkout,Declined test card,"1. Start checkout
+2. Enter declined test card
+3. Place order",Payment error is shown; cart is retained; no order created,High,"Negative, Regression",No,FR-07,Passed,,
+TC-027,Order Confirmation,Confirmation page after order,1. Place a valid order,"Order ID, items, total and address are shown correctly",High,"Smoke, Regression",Yes,FR-08,Passed,,
+TC-028,Order Confirmation,Confirmation email,"1. Place a valid order
+2. Check registered inbox",Email with matching order details is received,Medium,Regression,No,FR-08,Blocked,,
+TC-029,Order Confirmation,Refresh confirmation page,"1. Place an order
+2. Refresh the page
+3. Check order history",No duplicate order is created,High,"Negative, Regression",Yes,FR-08,Passed,,
+TC-030,Non-Functional,Home page load time,"1. Clear cache
+2. Load home page
+3. Measure in browser DevTools",Page loads within 3 seconds,Medium,Regression,Yes,NFR-Performance,Passed,,
+TC-031,Non-Functional,Mobile layout,"1. Open site at 375px width
+2. Browse, search and add to cart",No overlap or horizontal scroll; controls are usable,Medium,Regression,No,NFR-Usability,Skipped,Skipped intentionally: mobile layout not tested in this cycle.,
